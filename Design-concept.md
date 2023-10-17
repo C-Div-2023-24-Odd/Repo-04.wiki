@@ -5,7 +5,7 @@
 Design No. | Objective | Score Allocated | Justification for the Score |  
 -- | -- | -- | -- | --
 1 | Power consumption | 6 | not much of functions are placed so the power consumption should be less |  
-Ease of Use | 7 | user friendly as its almost automated |  
+|Ease of Use | 7 | user friendly as its almost automated |  
 Portability | 3 | not easy for transportation |  
 Maintainence | 8 | low maintenance |  
 Cost | 7 | cheap materials |  
