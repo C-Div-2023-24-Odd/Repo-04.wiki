@@ -18,8 +18,8 @@ Ni<html>
 12 | Indicator should be fixed when ingredients are over | yes | no | yes | no |  
 13 | machine should work for how many hours | 3-4hours | no | no | yes |  
 14 | Sensor should be fixed | yes | yes | no | no |
-15 |sensing of bread|yes|no|yes|no|
-16 |
+15 |sensing of bread when it reaches the ingredient compartment|yes|no|yes|no|
+16 |movement of bread from the container automatically|yes|no|yes|no|
   |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
@@ -29,7 +29,7 @@ Ni<html>
 
 
 
-Design a automatic sandwich maker machine which is able to do accurate and hygienic sandwich making process. It should be portable and user friendly and the energy consumption must be less.  Machine should be able to make at least 10 per minute. Budget of machine should not exceed Rs 4000.Machine should be less than 5kg. It should work for 3-4hrs continuously. Machine should indicate the user after sandwich processis completed and it should not prepare sandwich incase the ingredients are empty. It should indicate us when ingredients are empty.
+Design a automatic sandwich maker machine which is able to do accurate and hygienic sandwich making process. It should be portable and user friendly and the energy consumption must be less.  Machine should be able to make at least 10 per minute. Budget of machine should not exceed Rs 4000.Machine should be less than 5kg. It should work for 3-4hrs continuously. Sensing of bread when it reaches the ingredient compartment and movement of bread from container automatically.Machine should indicate the user after sandwich process is completed and it should not prepare sandwich incase the ingredients are empty. It should indicate us when ingredients are empty.
 
 <!--EndFragment-->
 </body>
