@@ -23,7 +23,11 @@
   |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
-  |   |   |   |   |   |  
+  |   |   |   |   |   | 
+
+
+
+Design a automatic sandwich maker machine which is able to do accurate and hygienic sandwich making process. It should be portable and user friendly and the energy consumption must be less.  Machine should be able to make at least 10 per minute. Budget of machine should not exceed Rs-4000.Machine should be less than 5kg. It should work for 3-4hrs continuously. Machine should indicate the user after sandwich processis completed and it should not prepare sandwich incase the ingredients are empty. It should indicate us when ingredients are empty.
 
 <!--EndFragment-->
 </body>
