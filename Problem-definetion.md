@@ -4,22 +4,22 @@ Ni<html>
 
   | Questions | Answers | Objective | Function | Constraint |  
 -- | -- | -- | -- | -- | -- | --
-1 | What should be the cost of machine | 4000 | no | no | yes |  
-2 | Machine should be fixed or portable | Portable | yes | no | no |  
-3 | Should the machine be automatic or mannual | Automatic | yes | no | no |  
-4 | What should be the weight of machine | less than 5kg | no | no | yes |  
-5 | How many sandwich should be prepared  per  minute | Atleast 10 | no | no | yes |  
-6 | It should have indicator to signal when process is completed | yes | no | yes | no |  
-7 | Should the machine be user friendly | yes | yes | no | no |  
-8 | Energy consumption | less | yes | no | no |  
-9 | Colour should be black | yes |   | no | yes |  
-10 | timer should be fix | yes | yes | no | no |  
-11 | Machine should be hygenic | yes | yes | no | no |  
-12 | Indicator should be fixed when ingredients are over | yes | no | yes | no |  
-13 | machine should work for how many hours | 3-4hours | no | no | yes |  
-14 | Sensor should be fixed | yes | yes | no | no |
-15 |sensing of bread when it reaches the ingredient compartment|yes|no|yes|no|
-16 |movement of bread from the container automatically|yes|no|yes|no|
+1 | What should be the cost of machine | 4000 | - | - | yes |  
+2 | Machine should be fixed or portable | Portable | yes | - | - |  
+3 | Should the machine be automatic or mannual | Automatic | yes | - | - |  
+4 | What should be the weight of machine | less than 5kg | - | - | yes |  
+5 | How many sandwich should be prepared  per  minute | Atleast 10 | - | - | yes |  
+6 | It should have indicator to signal when process is completed | yes | - | yes | - |  
+7 | Should the machine be user friendly | yes | yes | - | - |  
+8 | Energy consumption | less | yes | - | - |  
+9 | Colour should be black | yes | -  | - | yes |  
+10 | timer should be fix | yes | yes | - | - |  
+11 | Machine should be hygenic | yes | yes | - | - |  
+12 | Indicator should be fixed when ingredients are over | yes | - | yes | - |  
+13 | machine should work for how many hours | 3-4hours | - | - | yes |  
+14 | Sensor should be fixed | yes | yes | - | - |
+15 |sensing of bread when it reaches the ingredient compartment |yes| - | yes | - |
+16 |movement of bread from the container automatically |yes |- |yes |- |
   |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
