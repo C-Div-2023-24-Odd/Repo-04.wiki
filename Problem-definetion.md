@@ -1,4 +1,4 @@
-<html>
+Ni<html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
@@ -17,8 +17,10 @@
 11 | Machine should be hygenic | yes | yes | no | no |  
 12 | Indicator should be fixed when ingredients are over | yes | no | yes | no |  
 13 | machine should work for how many hours | 3-4hours | no | no | yes |  
-14 | Sensor should be fixed | yes | yes | no | no |  
-  |   |   |   |   |   |  
+14 | Sensor should be fixed | yes | yes | no | no |
+15 |sensing of bread|yes|no|yes|no|
+16 |
+  |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
@@ -27,7 +29,7 @@
 
 
 
-Design a automatic sandwich maker machine which is able to do accurate and hygienic sandwich making process. It should be portable and user friendly and the energy consumption must be less.  Machine should be able to make at least 10 per minute. Budget of machine should not exceed Rs-4000.Machine should be less than 5kg. It should work for 3-4hrs continuously. Machine should indicate the user after sandwich processis completed and it should not prepare sandwich incase the ingredients are empty. It should indicate us when ingredients are empty.
+Design a automatic sandwich maker machine which is able to do accurate and hygienic sandwich making process. It should be portable and user friendly and the energy consumption must be less.  Machine should be able to make at least 10 per minute. Budget of machine should not exceed Rs 4000.Machine should be less than 5kg. It should work for 3-4hrs continuously. Machine should indicate the user after sandwich processis completed and it should not prepare sandwich incase the ingredients are empty. It should indicate us when ingredients are empty.
 
 <!--EndFragment-->
 </body>
